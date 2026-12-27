@@ -11,6 +11,10 @@ web dashboard, ported from
 
 ![Hermes Web Themes — 101 dashboard themes](cover.png)
 
+## Compatibility
+
+These YAML themes target the legacy Hermes Web Dashboard (`hermes dashboard`), not the gateway Webapp (`hermes webapp`). Nous Research has deprecated the legacy dashboard and its theme extension interface; see the [upstream v1.1.1 notice](https://github.com/NousResearch/hermes-agent/blob/v1.1.1/apps/docs/content/en/user-guide/features/extending-the-dashboard.md). The new Webapp uses the Desktop Plugin SDK. Existing Desktop Packs are a candidate for the new UI, but Webapp compatibility has not yet been verified.
+
 ## Install
 
 Copy or symlink the themes into your Hermes dashboard-themes directory:
